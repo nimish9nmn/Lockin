@@ -1,0 +1,1 @@
+import"./DsGEWxw2.js";import{s,r as p}from"./wLPjcDya.js";import{I as a}from"./CFaZlaQf.js";var c=new Set(["$$slots","$$events","$$legacy"]);function m(e,o){let r=p(o,c);const t=[["rect",{width:"18",height:"11",x:"3",y:"11",rx:"2",ry:"2"}],["path",{d:"M7 11V7a5 5 0 0 1 10 0v4"}]];a(e,s({name:"lock"},()=>r,{get iconNode(){return t}}))}export{m as L};

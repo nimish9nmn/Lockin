@@ -1,0 +1,1 @@
+import"./DsGEWxw2.js";import{s as o,r as t}from"./wLPjcDya.js";import{I as p}from"./CFaZlaQf.js";var i=new Set(["$$slots","$$events","$$legacy"]);function m(r,e){let s=t(e,i);const c=[["path",{d:"M9 18V5l12-2v13"}],["circle",{cx:"6",cy:"18",r:"3"}],["circle",{cx:"18",cy:"16",r:"3"}]];p(r,o({name:"music"},()=>s,{get iconNode(){return c}}))}export{m as M};

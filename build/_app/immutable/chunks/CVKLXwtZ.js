@@ -1,0 +1,1 @@
+import"./DsGEWxw2.js";import{s,r as a}from"./wLPjcDya.js";import{I as p}from"./CFaZlaQf.js";var n=new Set(["$$slots","$$events","$$legacy"]);function h(e,r){let t=a(r,n);const o=[["path",{d:"M8 2v4"}],["path",{d:"M16 2v4"}],["rect",{width:"18",height:"18",x:"3",y:"4",rx:"2"}],["path",{d:"M3 10h18"}]];p(e,s({name:"calendar"},()=>t,{get iconNode(){return o}}))}export{h as C};
